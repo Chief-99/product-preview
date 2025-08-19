@@ -198,9 +198,16 @@ body {
     gap: var(--spacing-200);
 }
 
-.price {
+.current-price {
     font-family: var(--ff-title);
     font-size: var(--fs-title);
     color: var(--green-600);
     font-weight: 700;
+}
+
+.previous-price {
+    font-family: var(--ff-primary);
+    color: var(--grey-600);
+    font-size: var(--fs-old-price);
+    text-decoration: line-through;
 }
