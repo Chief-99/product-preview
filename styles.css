@@ -33,6 +33,7 @@ img {
     display: block;
     max-inline-size: 100%;
     block-size: auto;
+    object-fit: contain;
 }
 
 :root {
@@ -78,4 +79,12 @@ img {
 
 body {
     background-color: var(--cream-500);
+    height: 100vh;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
