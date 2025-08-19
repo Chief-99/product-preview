@@ -23,7 +23,7 @@ figure,
 blockquote,
 dl,
 dd {
-    margin-block-end: 0;
+    margin: 0;
 }
 
 /* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
@@ -196,12 +196,13 @@ body {
 .price-container {
     display: flex;
     gap: var(--spacing-200);
+    align-items: center;
 }
 
 .current-price {
     font-family: var(--ff-title);
     font-size: var(--fs-title);
-    color: var(--green-600);
+    color: var(--green-500);
     font-weight: 700;
 }
 
@@ -210,4 +211,19 @@ body {
     color: var(--grey-600);
     font-size: var(--fs-old-price);
     text-decoration: line-through;
+}
+
+.add-button {
+    background-color: var(--green-500);
+    border: none;
+    color: var(--white-000);
+    font-size: var(--fs-primary);
+    font-family: var(--ff-primary);
+    font-weight: bold;
+    line-height: var(--lh-button);
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-50);
 }
