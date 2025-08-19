@@ -172,3 +172,11 @@ body {
     line-height: var(--lh-secondary);
     letter-spacing: var(--ls-product);
 }
+
+.title {
+    font-family: var(--ff-title);
+    color: var(--black-800);
+    font-size: var(--fs-title);
+    font-weight: 700;
+    line-height: var(--lh-title);
+}
