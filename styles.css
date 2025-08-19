@@ -197,3 +197,10 @@ body {
     display: flex;
     gap: var(--spacing-200);
 }
+
+.price {
+    font-family: var(--ff-title);
+    font-size: var(--fs-title);
+    color: var(--green-600);
+    font-weight: 700;
+}
