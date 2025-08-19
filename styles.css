@@ -192,3 +192,8 @@ body {
     font-size: var(--fs-primary);
     line-height: var(--lh-description);
 }
+
+.price-container {
+    display: flex;
+    gap: var(--spacing-200);
+}
