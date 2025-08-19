@@ -164,3 +164,11 @@ body {
     flex-direction: column;
     gap: var(--spacing-300);
 }
+
+.product {
+    font-family: var(--ff-primary);
+    color: var(--grey-600);
+    font-size: var(--fs-product);
+    line-height: var(--lh-secondary);
+    letter-spacing: var(--ls-product);
+}
