@@ -67,7 +67,15 @@ img {
     --spacing-50: 0.25rem;
 }
 
-/* Given footer styling */
+/* Footer styling */
+footer {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+}
+
 .attribution {
     font-size: 11px;
     text-align: center;
@@ -79,12 +87,9 @@ img {
 
 body {
     background-color: var(--cream-500);
-    height: 100vh;
-}
-
-main {
-    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 100vh;
+    overflow: hidden;
 }
