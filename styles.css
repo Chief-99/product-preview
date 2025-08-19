@@ -1,24 +1,76 @@
-@import "modern-normalize";
-
 :root {
-  line-height: 1.5;
+    line-height: 1.5;
 }
 
-h1, h2, h3, h4, h5, figure, p, ol, ul {
-  margin: 0;
+h1,
+h2,
+h3,
+h4,
+h5,
+figure,
+p,
+ol,
+ul {
+    margin: 0;
 }
 
-ol[role="list"], ul[role="list"] {
-  list-style: none;
-  padding-inline: 0;
+ol[role="list"],
+ul[role="list"] {
+    list-style: none;
+    padding-inline: 0;
 }
 
-h1, h2, h3, h4, h5 {
-  font-size: inherit;
-  font-weight: inherit;
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-size: inherit;
+    font-weight: inherit;
 }
 
 img {
-  display: block;
-  max-inline-size: 100%;
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+}
+
+:root {
+    --black-800: #1c232b;
+    --grey-600: #6c7289;
+    --cream-500: #f2eae2;
+    --white-000: #fff;
+    --green-500: #3d8168;
+    --green-600: #1a4032;
+
+    --ff-title: 'Fraunces', serif;
+    --ff-primary: 'Montserrat', sans-serif;
+
+    --fs-title: 2.5rem;
+    --fs-primary: 0.875rem;
+    --fs-product: 0.75rem;
+    --fs-old-price: 0.8125rem;
+
+    --lh-title: 100%;
+    --lh-button: 110%;
+    --lh-description: 160%;
+    --lh-secondary: 120%;
+
+    --ls-product: 0.3125rem;
+
+    --spacing-500: 2.5rem;
+    --spacing-400: 2rem;
+    --spacing-300: 1.5rem;
+    --spacing-200: 1rem;
+    --spacing-100: 0.5rem;
+    --spacing-50: 0.25rem;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
 }
