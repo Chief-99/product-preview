@@ -91,8 +91,6 @@ textarea:not([rows]) {
     scroll-margin-block: 5ex;
 }
 
-
-
 :root {
     --black-800: #1c232b;
     --grey-600: #6c7289;
@@ -157,6 +155,12 @@ body {
     flex-direction: column;
     max-width: 18.75rem;
     border-radius: 0.5rem;
-    overflow: hidden;
-    /* for image to obey parent child rounded corners */
+    overflow: hidden;   /* for image to obey parent child rounded corners */
+}
+
+.content-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-300);
 }
