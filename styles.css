@@ -66,6 +66,7 @@ img {
     --spacing-50: 0.25rem;
 }
 
+/* Given footer styling */
 .attribution {
     font-size: 11px;
     text-align: center;
@@ -73,4 +74,8 @@ img {
 
 .attribution a {
     color: hsl(228, 45%, 44%);
+}
+
+body {
+    background-color: var(--cream-500);
 }
