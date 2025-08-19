@@ -185,3 +185,10 @@ body {
     font-weight: 700;
     line-height: var(--lh-title);
 }
+
+.product-description {
+    font-family: var(--ff-primary);
+    color: var(--grey-600);
+    font-size: var(--fs-primary);
+    line-height: var(--lh-description);
+}
